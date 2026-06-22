@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zakky | Full-Stack Developer Portfolio</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Portofolio profesional Zakky, Full-Stack Developer & UI/UX Enthusiast. Menampilkan keahlian, proyek, pengalaman kerja, dan kontak.">
+  <meta name="keywords" content="Zakky, Portfolio, Full-Stack Developer, Web Developer, React, Node.js, Portofolio Indonesia, Developer Junior">
+  <meta name="author" content="Zakky">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- HEADER / NAVBAR -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        ZAKKY<span class="logo-dot"></span>
+      </a>
+      
+      <nav class="nav-links" id="nav-links">
+        <a href="#home" class="nav-link active">Beranda</a>
+        <a href="#about" class="nav-link">Tentang</a>
+        <a href="#skills" class="nav-link">Skill</a>
+        <a href="#projects" class="nav-link">Proyek</a>
+        <a href="#experience" class="nav-link">Pengalaman</a>
+        <a href="#contact" class="nav-link">Kontak</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle tema gelap/terang">
+          <i data-lucide="sun" id="theme-icon"></i>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Buka menu navigasi">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="section hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-tag">
+          <span>👋 Halo! Selamat Datang</span>
+        </div>
+        <h1 class="hero-title">
+          Hi, Saya <span class="text-gradient">Zakky</span><br>
+          Full-Stack Developer
+        </h1>
+        <p class="hero-description">
+          Saya merancang dan membangun aplikasi web modern yang interaktif, responsif, dan berperforma tinggi. Berfokus pada kode yang bersih (clean code) dan pengalaman pengguna yang luar biasa.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            Lihat Proyek <i data-lucide="arrow-right"></i>
+          </a>
+          <a href="#contact" class="btn btn-secondary">
+            Hubungi Saya <i data-lucide="mail"></i>
+          </a>
+        </div>
+      </div>
+      
+      <div class="hero-visual">
+        <div class="hero-illustration">
+          <div class="sphere-glow"></div>
+          <div class="orbit-1">
+            <div class="orbit-dot"></div>
+          </div>
+          <div class="orbit-2">
+            <div class="orbit-dot"></div>
+          </div>
+          <div class="sphere">
+            <div class="sphere-inner"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title">Tentang Saya</h2>
+      <div class="about-grid">
+        <div class="about-img-container">
+          <div class="about-img-wrapper">
+            <img src="assets/avatar.png" alt="Foto Profil Zakky" class="about-img" id="about-avatar">
+          </div>
+        </div>
+        
+        <div class="about-content">
+          <p class="about-intro">
+            Seorang Web Developer berdedikasi tinggi dengan ketertarikan mendalam pada teknologi terbaru.
+          </p>
+          <p class="about-text">
+            Saya menyukai proses memecahkan masalah kompleks dan mengubahnya menjadi aplikasi web yang sederhana, fungsional, serta menarik secara visual. Selain menulis kode di sisi front-end dan back-end, saya juga selalu memperhatikan estetika desain dan performa aplikasi agar pengguna mendapatkan pengalaman terbaik.
+          </p>
+          
+          <div class="about-highlights">
+            <div class="highlight-item glass-card">
+              <div class="highlight-icon">
+                <i data-lucide="layout"></i>
+              </div>
+              <h3 class="highlight-title">Frontend Dev</h3>
+              <p class="highlight-desc">Membangun UI yang reaktif dan modern menggunakan React/Vue.</p>
+            </div>
+            
+            <div class="highlight-item glass-card">
+              <div class="highlight-icon">
+                <i data-lucide="database"></i>
+              </div>
+              <h3 class="highlight-title">Backend & API</h3>
+              <p class="highlight-desc">Membuat RESTful API yang aman dan scalable dengan NodeJS.</p>
+            </div>
+            
+            <div class="highlight-item glass-card">
+              <div class="highlight-icon">
+                <i data-lucide="smartphone"></i>
+              </div>
+              <h3 class="highlight-title">Responsive Design</h3>
+              <p class="highlight-desc">Menjamin website tampil sempurna di semua ukuran layar.</p>
+            </div>
+            
+            <div class="highlight-item glass-card">
+              <div class="highlight-icon">
+                <i data-lucide="zap"></i>
+              </div>
+              <h3 class="highlight-title">Performance</h3>
+              <p class="highlight-desc">Optimasi kecepatan website dan skor SEO yang optimal.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section class="section" id="skills">
+    <div class="container">
+      <h2 class="section-title">Keahlian</h2>
+      <div class="skills-grid">
+        <!-- Frontend Skills -->
+        <div class="skills-category glass-card">
+          <h3 class="skills-cat-title">
+            <i data-lucide="code-2"></i> Frontend
+          </h3>
+          <div class="skills-list">
+            <span class="skill-chip"><i data-lucide="chevron-right"></i>HTML5</span>
+            <span class="skill-chip"><i data-lucide="chevron-right"></i>CSS3</span>
+            <span class="skill-chip"><i data-lucide="chevron-right"></i>JavaScript</span>
+            <span class="skill-chip"><i data-lucide="chevron-right"></i>React.js</span>
+            <span class="skill-chip"><i data-lucide="chevron-right"></i>Vue.js</span>
+            <span class="skill-chip"><i data-lucide="chevron-right"></i>TailwindCSS</span>
+          </div>
+        </div>
+
+        <!-- Backend Skills -->
+        <div class="skills-category glass-card">
+          <h3 class="skills-cat-title">
+            <i data-lucide="server"></i> Backend & DB
+          </h3>
+          <div class="skills-list">
+            <span class="skill-chip"><i data-lucide="chevron-right"></i>Node.js</span>
+            <span class="skill-chip"><i data-lucide="chevron-right"></i>Express.js</span>
+            <span class="skill-chip"><i data-lucide="chevron-right"></i>MongoDB</span>
+            <span class="skill-chip"><i data-lucide="chevron-right"></i>PostgreSQL</span>
+            <span class="skill-chip"><i data-lucide="chevron-right"></i>RESTful API</span>
+          </div>
+        </div>
+
+        <!-- Tools & Others -->
+        <div class="skills-category glass-card">
+          <h3 class="skills-cat-title">
+            <i data-lucide="settings"></i> Tools & Lainnya
+          </h3>
+          <div class="skills-list">
+            <span class="skill-chip"><i data-lucide="chevron-right"></i>Git & GitHub</span>
+            <span class="skill-chip"><i data-lucide="chevron-right"></i>VS Code</span>
+            <span class="skill-chip"><i data-lucide="chevron-right"></i>Figma</span>
+            <span class="skill-chip"><i data-lucide="chevron-right"></i>npm / yarn</span>
+            <span class="skill-chip"><i data-lucide="chevron-right"></i>Vercel</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section-title">Proyek Pilihan</h2>
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card glass-card">
+          <div class="project-img-container">
+            <img src="assets/project_hardware.png" alt="Hardware Dev Hub Mockup" class="project-img">
+            <div class="project-overlay">
+              <span class="project-tag">E-Commerce</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">React</span>
+              <span class="project-tag">NodeJS</span>
+              <span class="project-tag">MongoDB</span>
+            </div>
+            <h3 class="project-title">Hardware Dev Hub</h3>
+            <p class="project-desc">
+              Toko online suku cadang komputer yang dilengkapi dengan keranjang belanja interaktif, validasi stok dinamis, dashboard transaksi, serta antarmuka yang sangat responsif.
+            </p>
+            <div class="project-links">
+              <a href="#" class="project-link" target="_blank" rel="noopener noreferrer">
+                <i data-lucide="github"></i> Code
+              </a>
+              <a href="#" class="project-link" target="_blank" rel="noopener noreferrer">
+                <i data-lucide="external-link"></i> Demo
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card glass-card">
+          <div class="project-img-container">
+            <img src="assets/project_smarthome.png" alt="Smart Home Dashboard Mockup" class="project-img">
+            <div class="project-overlay">
+              <span class="project-tag">IoT</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">VueJS</span>
+              <span class="project-tag">Express</span>
+              <span class="project-tag">MQTT</span>
+            </div>
+            <h3 class="project-title">Smart Home Dashboard</h3>
+            <p class="project-desc">
+              Dashboard IoT untuk memantau suhu ruangan secara real-time, mengontrol sakelar lampu rumah jarak jauh, dan memantau status konsumsi daya alat elektronik berbasis grafik interaktif.
+            </p>
+            <div class="project-links">
+              <a href="#" class="project-link" target="_blank" rel="noopener noreferrer">
+                <i data-lucide="github"></i> Code
+              </a>
+              <a href="#" class="project-link" target="_blank" rel="noopener noreferrer">
+                <i data-lucide="external-link"></i> Demo
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card glass-card">
+          <div class="project-img-container">
+            <img src="assets/project_finance.png" alt="Personal Finance Tracker Mockup" class="project-img">
+            <div class="project-overlay">
+              <span class="project-tag">Productivity</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">JS Vanilla</span>
+              <span class="project-tag">CSS Grid</span>
+              <span class="project-tag">ChartJS</span>
+            </div>
+            <h3 class="project-title">Finance Tracker</h3>
+            <p class="project-desc">
+              Aplikasi pencatatan keuangan pribadi harian dengan pengelompokan kategori pemasukan dan pengeluaran, analisis ringkasan bulanan dengan grafik, serta fitur export data.
+            </p>
+            <div class="project-links">
+              <a href="#" class="project-link" target="_blank" rel="noopener noreferrer">
+                <i data-lucide="github"></i> Code
+              </a>
+              <a href="#" class="project-link" target="_blank" rel="noopener noreferrer">
+                <i data-lucide="external-link"></i> Demo
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE & EDUCATION SECTION -->
+  <section class="section" id="experience">
+    <div class="container">
+      <h2 class="section-title">Pengalaman & Edukasi</h2>
+      <div class="timeline-container">
+        <!-- Experience 1 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-title">Junior Web Developer</h3>
+                <span class="timeline-org">TechCorp Indonesia</span>
+              </div>
+              <span class="timeline-date">2024 - Sekarang</span>
+            </div>
+            <p class="timeline-body">
+              Mengembangkan dan memelihara modul frontend dashboard internal perusahaan menggunakan React dan TailwindCSS. Berkolaborasi dengan tim backend untuk mengintegrasikan endpoint RESTful API dan meningkatkan waktu loading website sebesar 35%.
+            </p>
+          </div>
+        </div>
+
+        <!-- Experience 2 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-title">Frontend Bootcamp Graduate</h3>
+                <span class="timeline-org">Impact Academy</span>
+              </div>
+              <span class="timeline-date">2023 (6 Bulan)</span>
+            </div>
+            <p class="timeline-body">
+              Mengikuti bootcamp intensif 6 bulan berfokus pada web development dasar hingga advanced. Menguasai pembuatan website interaktif dengan Vanilla JavaScript, manajemen state React, deployment, serta alur kerja kolaborasi menggunakan Git/GitHub.
+            </p>
+          </div>
+        </div>
+
+        <!-- Education 1 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-title">Teknik Informatika (S1)</h3>
+                <span class="timeline-org">Universitas Teknologi</span>
+              </div>
+              <span class="timeline-date">2021 - 2025</span>
+            </div>
+            <p class="timeline-body">
+              Mempelajari dasar-dasar ilmu komputer seperti Algoritma & Struktur Data, pemrograman berorientasi objek (OOP), basis data relasional (SQL), serta rekayasa perangkat lunak. Lulus dengan fokus tugas akhir di bidang rekayasa web.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section-title">Hubungi Saya</h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3 class="text-gradient" style="font-size: 1.75rem; font-weight: 700;">Mari Berdiskusi!</h3>
+          <p class="contact-text-p">
+            Punya ide proyek menarik atau ingin berkolaborasi untuk membangun aplikasi hebat? Hubungi saya melalui formulir atau kontak di samping. Saya akan membalas pesan Anda sesegera mungkin!
+          </p>
+          
+          <div class="contact-methods">
+            <!-- Email -->
+            <div class="contact-method-card glass-card">
+              <div class="contact-method-icon">
+                <i data-lucide="mail"></i>
+              </div>
+              <div class="contact-method-details">
+                <h4>Email</h4>
+                <a href="mailto:zakky.dev@example.com">zakky.dev@example.com</a>
+              </div>
+            </div>
+            <!-- GitHub -->
+            <div class="contact-method-card glass-card">
+              <div class="contact-method-icon">
+                <i data-lucide="github"></i>
+              </div>
+              <div class="contact-method-details">
+                <h4>GitHub</h4>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer">github.com/zakky-dev</a>
+              </div>
+            </div>
+            <!-- LinkedIn -->
+            <div class="contact-method-card glass-card">
+              <div class="contact-method-icon">
+                <i data-lucide="linkedin"></i>
+              </div>
+              <div class="contact-method-details">
+                <h4>LinkedIn</h4>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">linkedin.com/in/zakky</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <form class="contact-form glass-card" id="contact-form">
+          <div class="form-group">
+            <label for="name">Nama Lengkap</label>
+            <input type="text" id="name" name="name" class="form-control" placeholder="Nama Anda" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="email">Alamat Email</label>
+            <input type="email" id="email" name="email" class="form-control" placeholder="nama@domain.com" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="subject">Subjek</label>
+            <input type="text" id="subject" name="subject" class="form-control" placeholder="Tujuan pesan Anda" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="message">Pesan Anda</label>
+            <textarea id="message" name="message" class="form-control" placeholder="Tuliskan pesan di sini..." required></textarea>
+          </div>
+          
+          <div class="form-status" id="form-status"></div>
+          
+          <button type="submit" class="btn btn-primary" style="justify-content: center; align-self: flex-start;">
+            Kirim Pesan <i data-lucide="send"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-socials">
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i data-lucide="github"></i></a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+        <a href="mailto:zakky.dev@example.com" aria-label="Email"><i data-lucide="mail"></i></a>
+      </div>
+      <p>&copy; 2026 Zakky. All rights reserved. Dibuat dengan dedikasi dan kode yang bersih.</p>
+    </div>
+  </footer>
+
+  <!-- Lucide Icons Scripts -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Main Script -->
+  <script src="script.js"></script>
+</body>
+</html>
